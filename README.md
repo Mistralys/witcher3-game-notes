@@ -6,9 +6,23 @@ Game notes for playing and modding the Witcher 3.
 
 ### Merging Scripts
 
-Don't use Vortex' auto-installed script merger, but this instead: 
+#### Purpose & Principle
 
-### Missing Merged Scripts Mod
+Mod scripts must be merged to be functional, which is used to resolve conflicts when multiple mods modify the same source code.
+
+These merged scripts must always be loaded at the very top of the load order. The script merger creates the mod `mod0000_MergedFiles` automatically. Vortex also recognizes this as a special mod, and will display it with a lock icon in the load order screen.
+
+#### Script Merger Tool
+
+Don't use Vortex' auto-installed script merger, but the "Script Merger - Remastered" instead: 
+
+https://www.nexusmods.com/witcher3/mods/13076
+
+This tool knows how to handle the new merge format, and has some handy diagnostics as well.
+
+#### Missing Merged Scripts Mod
+
+This happened to me after upgrading from a pre-Remastered game mod setup. 
 
 1. Open the game's documents folder: `C:\Users\{USERNAME}\Documents\The Witcher 3`
 2. Open `mods.settings`
